@@ -1,0 +1,17 @@
+.movies-container {
+    padding: 30px;
+    background-color: #f4f6f8;
+    min-height: 100vh;
+}
+
+.movies-container h1 {
+    text-align: center;
+    color: #263238;
+    margin-bottom: 30px;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
