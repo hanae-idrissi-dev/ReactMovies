@@ -15,8 +15,8 @@ Screenshots
 
 #Login Page
 
-[Login](captures/login.png)
+![Login](captures/login.png)
 
 #Movies Page
 
-[Movies](captures/movies.png)
+![Movies](captures/movies.png)
